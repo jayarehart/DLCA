@@ -1,0 +1,211 @@
+{
+  "schema": "dlca.building_inventory",
+  "schema_version": 3,
+  "name": "Thesis Chapter 4: Composite steel structural system",
+  "study_period": 60,
+  "assemblies": [
+    {
+      "name": "Steel",
+      "materials": [
+        {
+          "name": "Steel",
+          "quantity": 1140491.5679084999,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 1.109306378333591
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wood",
+      "materials": [
+        {
+          "name": "Plywood",
+          "quantity": 1910.623308,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 2.2
+            }
+          },
+          "biogenic": {
+            "co2": 1.8318068276436303,
+            "regrowth": "gaussian",
+            "rotation": 40
+          }
+        }
+      ]
+    },
+    {
+      "name": "Concrete",
+      "materials": [
+        {
+          "name": "Concrete 5000 psi, 0% SCM",
+          "quantity": 13.996306429166667,
+          "unit": "m3",
+          "modules": {
+            "A1-A3": {
+              "co2": 523.68
+            }
+          },
+          "carbonation": {
+            "strength_class": "25-35",
+            "cement": 435.00804180274326,
+            "surfaces": [
+              {
+                "area": 3.3333333333333335,
+                "exposure": "indoors",
+                "cover": "none"
+              }
+            ],
+            "end_of_life": {
+              "radius": 50.0,
+              "years": 1
+            }
+          }
+        },
+        {
+          "name": "Concrete 6000 psi, 0% SCM",
+          "quantity": 4802.329891666667,
+          "unit": "m3",
+          "modules": {
+            "A1-A3": {
+              "co2": 551.5
+            }
+          },
+          "carbonation": {
+            "strength_class": ">35",
+            "cement": 459.36396080992813,
+            "surfaces": [
+              {
+                "area": 3.3333333333333335,
+                "exposure": "indoors",
+                "cover": "none"
+              }
+            ],
+            "end_of_life": {
+              "radius": 50.0,
+              "years": 1
+            }
+          }
+        },
+        {
+          "name": "Concrete 5000 psi, 30% fly ash (foundation)",
+          "quantity": 9.140120404166668,
+          "unit": "m3",
+          "modules": {
+            "A1-A3": {
+              "co2": 406.04
+            }
+          },
+          "carbonation": {
+            "strength_class": "25-35",
+            "cement": 329.08811495754406,
+            "surfaces": [
+              {
+                "area": 3.3333333333333335,
+                "exposure": "buried",
+                "cover": "none"
+              }
+            ],
+            "end_of_life": {
+              "radius": 50.0,
+              "years": 1
+            }
+          }
+        },
+        {
+          "name": "Concrete 6000 psi, 30% fly ash (foundation)",
+          "quantity": 2880.9665000000005,
+          "unit": "m3",
+          "modules": {
+            "A1-A3": {
+              "co2": 427.19999999999993
+            }
+          },
+          "carbonation": {
+            "strength_class": ">35",
+            "cement": 347.7798667537557,
+            "surfaces": [
+              {
+                "area": 3.3333333333333335,
+                "exposure": "buried",
+                "cover": "none"
+              }
+            ],
+            "end_of_life": {
+              "radius": 50.0,
+              "years": 1
+            }
+          }
+        },
+        {
+          "name": "Concrete 6000 psi, 30% fly ash",
+          "quantity": 1233.24707625,
+          "unit": "m3",
+          "modules": {
+            "A1-A3": {
+              "co2": 427.2000000000001
+            }
+          },
+          "carbonation": {
+            "strength_class": ">35",
+            "cement": 347.7798667537557,
+            "surfaces": [
+              {
+                "area": 3.3333333333333335,
+                "exposure": "indoors",
+                "cover": "none"
+              }
+            ],
+            "end_of_life": {
+              "radius": 50.0,
+              "years": 1
+            }
+          }
+        },
+        {
+          "name": "CMU",
+          "quantity": 6347.47926,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.192
+            }
+          }
+        },
+        {
+          "name": "Mortar",
+          "quantity": 7493.1209669,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.309
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Whole system",
+      "materials": [
+        {
+          "name": "Transport and end of life (Tally)",
+          "quantity": 1,
+          "unit": "item",
+          "modules": {
+            "A4": {
+              "co2": 55132.0
+            },
+            "C4": {
+              "co2": 435976.0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

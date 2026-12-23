@@ -1,0 +1,210 @@
+{
+  "schema": "dlca.building_inventory",
+  "schema_version": 3,
+  "name": "Thesis Study 1: 1 kg of each material",
+  "study_period": 60,
+  "assemblies": [
+    {
+      "name": "Structure",
+      "materials": [
+        {
+          "name": "Steel",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 2.237178959,
+              "ch4": 0.00641,
+              "n2o": 3.99e-05
+            }
+          }
+        },
+        {
+          "name": "Concrete",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.151082799,
+              "ch4": 0.000142,
+              "n2o": 1.19e-06
+            }
+          },
+          "carbonation": {
+            "strength_class": "25-35",
+            "cement": 282.0,
+            "surfaces": [
+              {
+                "area": 0.022314431663857028,
+                "exposure": "indoors",
+                "cover": "none"
+              }
+            ],
+            "end_of_life": {
+              "radius": 50.0
+            },
+            "volume": 0.0004166666666666667
+          }
+        },
+        {
+          "name": "Glulam",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 1.283688802,
+              "ch4": 0.00111,
+              "n2o": 4.01e-05
+            }
+          },
+          "biogenic": {
+            "co2": 1.83,
+            "regrowth": "gaussian",
+            "rotation": 40
+          }
+        },
+        {
+          "name": "Bamboo",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 1.199827016,
+              "ch4": 0.00204,
+              "n2o": 4.15e-05
+            }
+          },
+          "biogenic": {
+            "co2": 1.83,
+            "regrowth": "gaussian",
+            "rotation": 5
+          }
+        },
+        {
+          "name": "OSB",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 1.158699152,
+              "ch4": 0.002,
+              "n2o": 2.67e-05
+            }
+          },
+          "biogenic": {
+            "co2": 1.83,
+            "regrowth": "gaussian",
+            "rotation": 40
+          }
+        }
+      ]
+    },
+    {
+      "name": "Finishing",
+      "materials": [
+        {
+          "name": "Mineral plaster",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.648471561,
+              "ch4": 0.000646,
+              "n2o": 3.63e-06
+            }
+          }
+        },
+        {
+          "name": "Gypsum board",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.308864022,
+              "ch4": 0.00056,
+              "n2o": 1.22e-05
+            }
+          }
+        },
+        {
+          "name": "Ceramic tiles",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.428859636,
+              "ch4": 0.0015,
+              "n2o": 2.23e-05
+            }
+          }
+        },
+        {
+          "name": "Solid wood",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.061396265,
+              "ch4": 0.000122,
+              "n2o": 3.41e-06
+            }
+          },
+          "biogenic": {
+            "co2": 1.83,
+            "regrowth": "gaussian",
+            "rotation": 75
+          }
+        },
+        {
+          "name": "Clay plaster",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.029709989,
+              "ch4": 6.76e-05,
+              "n2o": 8.26e-07
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Insulation",
+      "materials": [
+        {
+          "name": "Straw",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.06375704,
+              "ch4": 0.000109,
+              "n2o": 0.00017
+            }
+          },
+          "biogenic": {
+            "co2": 1.47,
+            "regrowth": "instant"
+          }
+        },
+        {
+          "name": "Hemp fibres",
+          "quantity": 1.0,
+          "unit": "kg",
+          "modules": {
+            "A1-A3": {
+              "co2": 0.220991054,
+              "ch4": 0.000702032,
+              "n2o": 4.17e-05
+            }
+          },
+          "biogenic": {
+            "co2": 1.65,
+            "regrowth": "instant"
+          }
+        }
+      ]
+    }
+  ]
+}
